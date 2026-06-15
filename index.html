@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neelaveni Dental Clinic - Modern Dental Booking & Care</title>
+    <meta name="description" content="Book appointments at Neelaveni Dental Clinic in Vengal Rao Nagar, Hyderabad. Experienced dentists, comprehensive dental treatments, and real-time scheduling.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons (CDN) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header/Navigation -->
+    <header class="app-header">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <span class="logo-icon"><i data-lucide="activity"></i></span>
+                <div class="logo-text">
+                    <h1>Neelaveni</h1>
+                    <span>DENTAL CLINIC</span>
+                </div>
+            </a>
+            
+            <nav class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#dentists" class="nav-link">Our Doctors</a>
+                <a href="#gallery" class="nav-link">Gallery</a>
+                <a href="#reviews" class="nav-link">Reviews</a>
+                <a href="#booking" class="btn btn-primary nav-book-btn">Book Appointment</a>
+                <button class="btn btn-outline admin-toggle-btn" id="adminToggleBtn">
+                    <i data-lucide="shield-check"></i> Admin Portal
+                </button>
+            </nav>
+
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Patient-Facing Portal Container -->
+    <main id="patientPortal" class="portal-view">
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="badge-accent"><i data-lucide="sparkles"></i> 4.5/5 Rated Dental Care in Hyderabad</div>
+                    <h2 class="hero-title">Your Smile Deserves the Best Care</h2>
+                    <p class="hero-subtitle">Neelaveni Dental Clinic offers top-tier personalized diagnostics, orthodontics, and implants. Conveniently located beside NRI College, Vengal Rao Nagar.</p>
+                    
+                    <div class="hero-cta-group">
+                        <a href="#booking" class="btn btn-primary btn-lg">Schedule Visit <i data-lucide="arrow-right"></i></a>
+                        <a href="tel:040PXX40" class="btn btn-outline btn-lg"><i data-lucide="phone"></i> Call Clinic</a>
+                    </div>
+
+                    <div class="hero-features">
+                        <div class="feature-item">
+                            <i data-lucide="calendar-check"></i>
+                            <span>Google Calendar Synced</span>
+                        </div>
+                        <div class="feature-item">
+                            <i data-lucide="award"></i>
+                            <span>Expert Dental Specialists</span>
+                        </div>
+                        <div class="feature-item">
+                            <i data-lucide="shield-alert"></i>
+                            <span>Hygiene & Safety First</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="image-wrapper glass-card">
+                        <img src="assets/hero.png" alt="Neelaveni Dental Clinic Interior Lobby" class="hero-img">
+                    </div>
+                    <!-- Quick Info Floating Card -->
+                    <div class="floating-card location-card glass-card">
+                        <i data-lucide="map-pin"></i>
+                        <div>
+                            <h4>Our Address</h4>
+                            <p>Beside NRI College, Vengal Rao Nagar, Hyderabad</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="subtitle">Treatments & Services</span>
+                    <h3 class="section-title">Comprehensive Care For Every Smile</h3>
+                    <p class="section-desc">Our clinic is equipped with advanced tools to deliver top-tier treatments, ensuring comfortable and efficient visits.</p>
+                </div>
+
+                <div class="services-grid">
+                    <div class="service-card glass-card">
+                        <div class="service-icon"><i data-lucide="smile"></i></div>
+                        <h4>General Dentistry</h4>
+                        <p>Routine dental exams, scaling, plaque removal, and general cleanings to keep your teeth sparkling clean.</p>
+                        <span class="service-price">From ₹500</span>
+                    </div>
+                    <div class="service-card glass-card">
+                        <div class="service-icon"><i data-lucide="shield"></i></div>
+                        <h4>Root Canal Therapy</h4>
+                        <p>Painless and precise endodontic therapy by Dr. Neelaveni to save compromised teeth and relieve pain.</p>
+                        <span class="service-price">From ₹3,500</span>
+                    </div>
+                    <div class="service-card glass-card">
+                        <div class="service-icon"><i data-lucide="grid"></i></div>
+                        <h4>Braces & Orthodontics</h4>
+                        <p>Modern brackets, ceramic braces, and clear aligners supervised by our orthodontic surgeon.</p>
+                        <span class="service-price">From ₹25,000</span>
+                    </div>
+                    <div class="service-card glass-card">
+                        <div class="service-icon"><i data-lucide="sparkle"></i></div>
+                        <h4>Dental Implants</h4>
+                        <p>Permanent, natural-looking replacement of lost teeth using high-grade biocompatible titanium implants.</p>
+                        <span class="service-price">From ₹18,000</span>
+                    </div>
+                    <div class="service-card glass-card">
+                        <div class="service-icon"><i data-lucide="baby"></i></div>
+                        <h4>Pediatric Dentistry</h4>
+                        <p>Specially tailored dental checkups, sealants, and cavity preventions for our little patients.</p>
+                        <span class="service-price">From ₹800</span>
+                    </div>
+                    <div class="service-card glass-card">
+                        <div class="service-icon"><i data-lucide="scan-line"></i></div>
+                        <h4>Digital X-Ray & Imaging</h4>
+                        <p>Ultra-low exposure high-definition dental radiographs for fast and accurate diagnosis.</p>
+                        <span class="service-price">From ₹300</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Team Section -->
+        <section id="dentists" class="dentists-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="subtitle">Meet Our Specialists</span>
+                    <h3 class="section-title">Experienced Doctors Dedicated to You</h3>
+                    <p class="section-desc">Get treatment from our growing team of dedicated partner dentists.</p>
+                </div>
+
+                <!-- Dynamically populated via JS -->
+                <div class="dentists-grid" id="dentistsContainer">
+                    <!-- Dynamic doctor cards go here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Booking & Scheduler Section -->
+        <section id="booking" class="booking-section">
+            <div class="container booking-container">
+                <div class="booking-info">
+                    <span class="subtitle">Book Your Slot</span>
+                    <h3 class="section-title">Schedule An Appointment Instantly</h3>
+                    <p class="booking-explanation">Select your preferred dentist, date, and time. Slots are synced in real-time with our doctors' Google Calendars, preventing double bookings.</p>
+                    
+                    <div class="clinic-details-list">
+                        <div class="detail-item">
+                            <i data-lucide="clock"></i>
+                            <div>
+                                <h5>Working Hours</h5>
+                                <p>Mon - Sat: 9:30 AM - 7:00 PM (Sunday Closed)</p>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <i data-lucide="map-pinned"></i>
+                            <div>
+                                <h5>Address</h5>
+                                <p>Main Road, Beside NRI College, Vengal Rao Nagar, SR Nagar, Hyderabad, 500038</p>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <i data-lucide="wallet"></i>
+                            <div>
+                                <h5>Payment Modes</h5>
+                                <p>UPI, Credit/Debit Cards, Cash, Bank Transfer</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Interactive Booking Form Wrapper -->
+                <div class="booking-card glass-card">
+                    <form id="appointmentForm" class="appointment-form">
+                        <div class="form-step active" id="step1">
+                            <h4>Select Appointment Settings</h4>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="doctorSelect">Select Dentist</label>
+                                    <select id="doctorSelect" required>
+                                        <option value="any">Any Dentist (First Available)</option>
+                                        <!-- Doctor options dynamically populated -->
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="serviceSelect">Service Required</label>
+                                    <select id="serviceSelect" required>
+                                        <option value="" disabled selected>Choose a Service</option>
+                                        <option value="General Consultation">General Consultation (₹500)</option>
+                                        <option value="Root Canal Treatment">Root Canal Treatment (₹3,500)</option>
+                                        <option value="Orthodontic Braces Alignment">Braces / Aligner check (₹25,000)</option>
+                                        <option value="Dental Implants">Dental Implants (₹18,000)</option>
+                                        <option value="Pediatric Dental Checkup">Pediatric Dental Checkup (₹800)</option>
+                                        <option value="Scaling & Cleanings">Dental Scaling & Cleaning (₹1,200)</option>
+                                    </select>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="bookingDate">Choose Appointment Date</label>
+                                <input type="date" id="bookingDate" required>
+                            </div>
+
+                            <div class="form-group slots-group">
+                                <label>Available Slots (Google Calendar Synced)</label>
+                                <p class="slots-hint" id="slotsHint">Please select a date to load available time slots.</p>
+                                <div class="slots-grid" id="slotsContainer">
+                                    <!-- Time slots will be populated via JavaScript -->
+                                </div>
+                            </div>
+
+                            <button type="button" class="btn btn-primary btn-block" id="nextStepBtn" disabled>
+                                Next: Contact Information <i data-lucide="chevron-right"></i>
+                            </button>
+                        </div>
+
+                        <div class="form-step" id="step2">
+                            <h4>Patient Details</h4>
+                            <button type="button" class="btn-back" id="backStepBtn">
+                                <i data-lucide="arrow-left"></i> Back to Calendar
+                            </button>
+
+                            <div class="form-group">
+                                <label for="patientName">Full Name</label>
+                                <div class="input-with-icon">
+                                    <i data-lucide="user"></i>
+                                    <input type="text" id="patientName" placeholder="John Doe" required>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="patientPhone">Phone Number</label>
+                                    <div class="input-with-icon">
+                                        <i data-lucide="phone"></i>
+                                        <input type="tel" id="patientPhone" placeholder="9876543210" required>
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="patientEmail">Email Address</label>
+                                    <div class="input-with-icon">
+                                        <i data-lucide="mail"></i>
+                                        <input type="email" id="patientEmail" placeholder="name@domain.com" required>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="patientNotes">Symptoms or Special Requests (Optional)</label>
+                                <textarea id="patientNotes" placeholder="Describe your dental symptoms or specific requests..." rows="3"></textarea>
+                            </div>
+
+                            <!-- Booking summary card -->
+                            <div class="booking-summary-box">
+                                <h5>Booking Details</h5>
+                                <div class="summary-details">
+                                    <p><strong>Dentist:</strong> <span id="summaryDoctor">-</span></p>
+                                    <p><strong>Treatment:</strong> <span id="summaryService">-</span></p>
+                                    <p><strong>Schedule:</strong> <span id="summaryDate">-</span> at <span id="summaryTime">-</span></p>
+                                </div>
+                            </div>
+
+                            <button type="submit" class="btn btn-success btn-block" id="submitBookingBtn">
+                                Confirm & Book Appointment <i data-lucide="check-circle"></i>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="gallery-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="subtitle">Our Facilities</span>
+                    <h3 class="section-title">A Glimpse Inside Our Clinic</h3>
+                    <p class="section-desc">Experience our modern, sterile, and welcoming environment designed for your comfort and premium dental care.</p>
+                </div>
+                
+                <div class="gallery-grid">
+                    <div class="gallery-item glass-card">
+                        <img src="assets/gallery_reception.png" alt="Enhanced Reception Desk Area">
+                        <div class="gallery-caption">
+                            <h5>Reception Lounge</h5>
+                            <p>Premium, comfortable seating and clean glass partition lounge.</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item glass-card">
+                        <img src="assets/gallery_chair_orange.png" alt="Modern Dental Chair Orange">
+                        <div class="gallery-caption">
+                            <h5>Primary Treatment Operatory</h5>
+                            <p>State-of-the-art diagnostic chair with warm natural daylight.</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item glass-card">
+                        <img src="assets/gallery_chair_blue.png" alt="Advanced Dental Chair Blue">
+                        <div class="gallery-caption">
+                            <h5>Specialist Surgical Room</h5>
+                            <p>Equipped with advanced sterilization and restorative gear.</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item glass-card">
+                        <img src="assets/gallery_staff_desk.png" alt="Specialist Directory & Staff Desk">
+                        <div class="gallery-caption">
+                            <h5>Reception & Specialist Board</h5>
+                            <p>Welcoming support desk featuring our consultation directories.</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item glass-card">
+                        <img src="assets/gallery_treatment.png" alt="Dental Treatment In Progress">
+                        <div class="gallery-caption">
+                            <h5>Patient Care In Action</h5>
+                            <p>Attentive, hygienic treatment procedures by expert specialists.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reviews Section -->
+        <section id="reviews" class="reviews-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="subtitle">Justdial Reviews</span>
+                    <h3 class="section-title">What Our Patients Say About Us</h3>
+                    <div class="rating-summary-row">
+                        <span class="rating-number">4.5</span>
+                        <div class="stars-outer">
+                            <i data-lucide="star" class="fill"></i>
+                            <i data-lucide="star" class="fill"></i>
+                            <i data-lucide="star" class="fill"></i>
+                            <i data-lucide="star" class="fill"></i>
+                            <i data-lucide="star-half" class="fill"></i>
+                        </div>
+                        <span class="rating-count">(Based on 16 Customer Reviews & Ratings)</span>
+                    </div>
+                </div>
+
+                <div class="reviews-grid">
+                    <div class="review-card glass-card">
+                        <div class="review-header">
+                            <div class="author-avatar"><i data-lucide="user"></i></div>
+                            <div>
+                                <h4>AashiQue</h4>
+                                <span class="review-date">22nd December, 2014</span>
+                            </div>
+                        </div>
+                        <div class="review-rating">
+                            <i data-lucide="star" class="fill"></i>
+                            <i data-lucide="star" class="fill"></i>
+                            <i data-lucide="star" class="fill"></i>
+                            <i data-lucide="star" class="fill"></i>
+                            <i data-lucide="star" class="fill"></i>
+                        </div>
+                        <p class="review-text">"Excellent dental clinic. I got my composite fillings done here and the dentist was extremely professional and patient."</p>
+                    </div>
+
+                    <div class="review-card glass-card">
+                        <div class="review-header">
+                            <div class="author-avatar"><i data-lucide="user"></i></div>
+                            <div>
+                                <h4>Agarwal</h4>
+                                <span class="review-date">5th July, 2014</span>
+                            </div>
+                        </div>
+                        <div class="review-rating">
+                            <i data-lucide="star" class="fill"></i>
+                            <i data-lucide="star" class="fill"></i>
+                            <i data-lucide="star" class="fill"></i>
+                            <i data-lucide="star" class="fill"></i>
+                            <i data-lucide="star" class="fill"></i>
+                        </div>
+                        <p class="review-text">"Excellent. Got immediate relief from teeth pain. Dr. Neelaveni is highly recommended for root canals."</p>
+                    </div>
+
+                    <div class="review-card glass-card">
+                        <div class="review-header">
+                            <div class="author-avatar"><i data-lucide="user"></i></div>
+                            <div>
+                                <h4>Vivek Rajput</h4>
+                                <span class="review-date">14th May, 2013</span>
+                            </div>
+                        </div>
+                        <div class="review-rating">
+                            <i data-lucide="star" class="fill"></i>
+                            <i data-lucide="star" class="fill"></i>
+                            <i data-lucide="star" class="fill"></i>
+                            <i data-lucide="star" class="fill"></i>
+                            <i data-lucide="star"></i>
+                        </div>
+                        <p class="review-text">"Very Good treatment setup. The hygiene is maintained perfectly and the consultation fees are reasonable."</p>
+                    </div>
+                </div>
+            </div>
+        <!-- Location & Map Section -->
+        <section id="location" class="location-section">
+            <div class="container location-grid">
+                <div class="location-info-box">
+                    <span class="subtitle">Find Us</span>
+                    <h3>Visit Neelaveni Dental Clinic</h3>
+                    <p>Located in the heart of Vengal Rao Nagar, Hyderabad. Easily accessible with public transport and ample street parking available.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-card glass-card">
+                            <i data-lucide="map-pin"></i>
+                            <div>
+                                <h5>Address</h5>
+                                <p>32/B, Vengal Rao Nagar Colony, Beside NRI Junior College, SR Nagar, Hyderabad, 500038</p>
+                            </div>
+                        </div>
+                        <div class="contact-card glass-card">
+                            <i data-lucide="phone"></i>
+                            <div>
+                                <h5>Call to Schedule</h5>
+                                <p>040-PXX40 (Clinic Desk)<br>+91 98480 22338</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="location-map glass-card">
+                    <!-- Google Maps Iframe Embed -->
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3806.8837379201944!2d78.43794357582845!3d17.441391783457193!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb90ca3fffffff%3A0x7d6a5963f458e0a3!2sNeelaveni%20Dental%20Clinic!5e0!3m2!1sen!2sin!4v1718465000000!5m2!1sen!2sin" 
+                        width="100%" 
+                        height="400" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="Google Map Location of Neelaveni Dental Clinic">
+                    </iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Administrative Portal Container -->
+    <main id="adminPortal" class="portal-view hidden">
+        <section class="admin-section">
+            <div class="container">
+                <div class="admin-header-row">
+                    <div>
+                        <span class="badge-admin">Admin Dashboard</span>
+                        <h2>Clinic Appointment Manager</h2>
+                    </div>
+                    
+                    <div class="admin-actions-bar">
+                        <button class="btn btn-primary" id="adminAddBookingBtn">
+                            <i data-lucide="phone-call"></i> Add Offline/Call Booking
+                        </button>
+                        <button class="btn btn-outline" id="adminManageStaffBtn">
+                            <i data-lucide="users-round"></i> Add New Doctor
+                        </button>
+                        <button class="btn btn-outline" id="adminSignOutBtn" style="border-color: var(--danger); color: var(--danger);">
+                            <i data-lucide="log-out"></i> Sign Out
+                        </button>
+                    </div>
+
+                    <!-- Google Calendar Integration Widget -->
+                    <div class="gcal-widget glass-card">
+                        <div class="widget-header">
+                            <i data-lucide="calendar" class="gcal-logo"></i>
+                            <div>
+                                <h4>Google Calendar</h4>
+                                <span class="sync-status status-active" id="gcalSyncIndicator">
+                                    <span class="pulse-dot"></span> Synced
+                                </span>
+                            </div>
+                        </div>
+                        <div class="widget-actions">
+                            <button class="btn btn-sm btn-outline" id="syncCalendarBtn">
+                                <i data-lucide="refresh-cw"></i> Sync Now
+                            </button>
+                            <button class="btn btn-sm btn-icon" id="gcalConfigToggle" title="Integration Settings">
+                                <i data-lucide="settings"></i>
+                            </button>
+                        </div>
+                        
+                        <!-- Mini settings dropdown inside widget -->
+                        <div class="gcal-dropdown hidden" id="gcalDropdown">
+                            <h5>API Synchronization Config</h5>
+                            <div class="form-group">
+                                <label>Sync Interval</label>
+                                <select>
+                                    <option>Real-time (Webhook)</option>
+                                    <option>Every 5 minutes</option>
+                                    <option>Manual Sync only</option>
+                                </select>
+                            </div>
+                            <div class="form-group toggle-row">
+                                <label>Simulate Slot Conflicts</label>
+                                <input type="checkbox" id="simulateConflicts" checked>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Stats Cards -->
+                <div class="admin-stats-grid">
+                    <div class="stat-card glass-card">
+                        <div class="stat-icon stat-blue"><i data-lucide="calendar"></i></div>
+                        <div class="stat-details">
+                            <span class="stat-label">Total Bookings</span>
+                            <h3 id="statTotalBookings">0</h3>
+                        </div>
+                    </div>
+                    <div class="stat-card glass-card">
+                        <div class="stat-icon stat-yellow"><i data-lucide="clock"></i></div>
+                        <div class="stat-details">
+                            <span class="stat-label">Pending Approval</span>
+                            <h3 id="statPendingBookings">0</h3>
+                        </div>
+                    </div>
+                    <div class="stat-card glass-card">
+                        <div class="stat-icon stat-green"><i data-lucide="check-square"></i></div>
+                        <div class="stat-details">
+                            <span class="stat-label">Confirmed Slots</span>
+                            <h3 id="statConfirmedBookings">0</h3>
+                        </div>
+                    </div>
+                    <div class="stat-card glass-card">
+                        <div class="stat-icon stat-red"><i data-lucide="x-circle"></i></div>
+                        <div class="stat-details">
+                            <span class="stat-label">Cancelled Slots</span>
+                            <h3 id="statCancelledBookings">0</h3>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Admin Tabs -->
+                <div class="admin-tabs">
+                    <button class="admin-tab-btn active" id="tabListBtn"><i data-lucide="list"></i> Active Bookings List</button>
+                    <button class="admin-tab-btn" id="tabCalendarBtn"><i data-lucide="calendar-days"></i> Monthly Calendar View</button>
+                </div>
+
+                <!-- Bookings Panel List View -->
+                <div class="admin-tab-content active" id="tabListContent">
+                    <div class="admin-table-card glass-card">
+                        <div class="card-header-row">
+                            <h3>Active Bookings</h3>
+                            <div class="table-filters">
+                                <input type="text" id="adminSearchInput" placeholder="Search patients..." class="search-input">
+                                <select id="adminDoctorFilter">
+                                    <option value="all">All Doctors</option>
+                                    <!-- Populated dynamically via JS -->
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="table-responsive">
+                            <table class="admin-table">
+                                <thead>
+                                    <tr>
+                                        <th>Patient</th>
+                                        <th>Contact / Source</th>
+                                        <th>Doctor / Service</th>
+                                        <th>Date / Time</th>
+                                        <th>Status</th>
+                                        <th>Actions</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="bookingsTableBody">
+                                    <!-- Dynamic rows loaded via app.js -->
+                                </tbody>
+                            </table>
+                            <div class="empty-state hidden" id="noBookingsState">
+                                <i data-lucide="folder-open"></i>
+                                <p>No bookings match the search criteria.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bookings Panel Monthly Calendar View -->
+                <div class="admin-tab-content hidden" id="tabCalendarContent">
+                    <div class="admin-calendar-card glass-card">
+                        <!-- Calendar Header Controls -->
+                        <div class="calendar-controls-row">
+                            <div class="calendar-navigation">
+                                <button class="btn btn-sm btn-outline" id="prevMonthBtn"><i data-lucide="chevron-left"></i></button>
+                                <h3 id="calendarCurrentMonthYear">June 2026</h3>
+                                <button class="btn btn-sm btn-outline" id="nextMonthBtn"><i data-lucide="chevron-right"></i></button>
+                            </div>
+                            <div class="calendar-filters">
+                                <select id="calendarDoctorFilter">
+                                    <option value="all">All Calendar Feeds</option>
+                                    <!-- Dynamic doctors options -->
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- Calendar Month Grid Layout -->
+                        <div class="calendar-month-grid">
+                            <div class="calendar-day-header">Sun</div>
+                            <div class="calendar-day-header">Mon</div>
+                            <div class="calendar-day-header">Tue</div>
+                            <div class="calendar-day-header">Wed</div>
+                            <div class="calendar-day-header">Thu</div>
+                            <div class="calendar-day-header">Fri</div>
+                            <div class="calendar-day-header">Sat</div>
+                            
+                            <div class="calendar-days-container" id="calendarDaysContainer">
+                                <!-- Calendar days dynamically generated by app.js -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- Modal for Admin Passcode / Verification -->
+    <div class="modal hidden" id="adminAuthModal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content glass-card">
+            <div class="modal-header">
+                <h3>Admin Authorization</h3>
+                <button class="modal-close" id="authModalClose"><i data-lucide="x"></i></button>
+            </div>
+            <div class="modal-body">
+                <p>Please enter the administrative passcode to access the booking manager.</p>
+                <div class="form-group">
+                    <label for="adminPasscode">Passcode</label>
+                    <input type="password" id="adminPasscode" placeholder="••••••••" required>
+                    <span class="error-text hidden" id="authErrorMsg">Incorrect passcode. Try again. (Passcode: admin123)</span>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-outline" id="authCancelBtn">Cancel</button>
+                <button class="btn btn-primary" id="authSubmitBtn">Submit passcode</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal for Adding Offline / Call Booking -->
+    <div class="modal hidden" id="offlineBookingModal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content glass-card" style="max-width: 600px;">
+            <div class="modal-header">
+                <h3>Create New Booking (Offline / Phone / Walk-in)</h3>
+                <button class="modal-close" id="offlineModalClose"><i data-lucide="x"></i></button>
+            </div>
+            <form id="offlineBookingForm">
+                <div class="modal-body">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="offlinePatientName">Patient Full Name</label>
+                            <input type="text" id="offlinePatientName" placeholder="Full Name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="offlineSource">Booking Source</label>
+                            <select id="offlineSource" required>
+                                <option value="Phone Call">Phone Call</option>
+                                <option value="Walk-in">Walk-in / Offline</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="offlinePhone">Phone Number</label>
+                            <input type="tel" id="offlinePhone" placeholder="Phone Number" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="offlineEmail">Email Address</label>
+                            <input type="email" id="offlineEmail" placeholder="Email (Optional)">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="offlineDoctorSelect">Select Dentist</label>
+                            <select id="offlineDoctorSelect" required>
+                                <!-- Populated dynamically -->
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="offlineServiceSelect">Select Service</label>
+                            <select id="offlineServiceSelect" required>
+                                <option value="General Consultation">General Consultation (₹500)</option>
+                                <option value="Root Canal Treatment">Root Canal Treatment (₹3,500)</option>
+                                <option value="Orthodontic Braces Alignment">Braces / Aligner check (₹25,000)</option>
+                                <option value="Dental Implants">Dental Implants (₹18,000)</option>
+                                <option value="Pediatric Dental Checkup">Pediatric Dental Checkup (₹800)</option>
+                                <option value="Scaling & Cleanings">Dental Scaling & Cleaning (₹1,200)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="offlineBookingDate">Date</label>
+                        <input type="date" id="offlineBookingDate" required>
+                    </div>
+
+                    <div class="form-group slots-group">
+                        <label>Available Slots (Google Calendar Synced)</label>
+                        <p class="slots-hint" id="offlineSlotsHint">Please select a date to load slots.</p>
+                        <div class="slots-grid" id="offlineSlotsContainer">
+                            <!-- Populated dynamically -->
+                        </div>
+                    </div>
+
+                    <div class="form-group" style="margin-top: 12px;">
+                        <label for="offlineNotes">Symptoms or Receptionist Notes</label>
+                        <textarea id="offlineNotes" placeholder="Write internal clinic notes here..." rows="2"></textarea>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-outline" id="offlineCancelBtn">Cancel</button>
+                    <button type="submit" class="btn btn-success" id="offlineSubmitBtn" disabled>Create Booking</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Modal for Adding New Doctor (Staff Management) -->
+    <div class="modal hidden" id="manageStaffModal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content glass-card" style="max-width: 500px;">
+            <div class="modal-header">
+                <h3>Add New Doctor to Team</h3>
+                <button class="modal-close" id="staffModalClose"><i data-lucide="x"></i></button>
+            </div>
+            <form id="addDoctorForm">
+                <div class="modal-body">
+                    <p>Register a new dentist. This will automatically allocate a slot feed and link their Google Calendar ID to sync availability.</p>
+                    
+                    <div class="form-group">
+                        <label for="newDocName">Doctor Name</label>
+                        <input type="text" id="newDocName" placeholder="e.g. Dr. Ramesh Babu" required>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="newDocDegree">Degrees / Qualifications</label>
+                            <input type="text" id="newDocDegree" placeholder="e.g. MDS (Pedodontics)" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="newDocExperience">Years of Experience</label>
+                            <input type="text" id="newDocExperience" placeholder="e.g. 8+ Years" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="newDocRole">Position / Specialty Role</label>
+                        <input type="text" id="newDocRole" placeholder="e.g. Pediatric Dental Specialist" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="newDocBio">Brief Biography (Displayed on Patient Site)</label>
+                        <textarea id="newDocBio" placeholder="Dr. Ramesh specializes in pediatric treatments..." rows="3" required></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="newDocGcal">Google Calendar ID</label>
+                        <div class="input-with-icon">
+                            <i data-lucide="mail"></i>
+                            <input type="email" id="newDocGcal" placeholder="dr.ramesh.dental@gmail.com" required>
+                        </div>
+                        <span class="slots-hint" style="margin-top: 2px;">Required to pull and sync live calendar slot templates.</span>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-outline" id="staffCancelBtn">Cancel</button>
+                    <button type="submit" class="btn btn-primary">Add Doctor & Sync Calendar</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Modal for Daily Appointments Details (Calendar Day Click) -->
+    <div class="modal hidden" id="dailyAppointmentsModal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content glass-card" style="max-width: 500px;">
+            <div class="modal-header">
+                <h3>Appointments on <span id="dailyModalDateText">15/06/2026</span></h3>
+                <button class="modal-close" id="dailyModalClose"><i data-lucide="x"></i></button>
+            </div>
+            <div class="modal-body">
+                <div class="daily-appointments-list" id="dailyAppointmentsListContainer">
+                    <!-- Dynamic entries loaded via JS -->
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-outline" id="dailyModalCloseBtn">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Booking Confirmation Notification Toast -->
+    <div class="toast-notification hidden" id="toast">
+        <i data-lucide="check-circle" class="toast-icon"></i>
+        <div class="toast-body">
+            <h4 id="toastTitle">Appointment Confirmed</h4>
+            <p id="toastMessage">Your slot has been synced to the Google Calendar.</p>
+        </div>
+    </div>
+
+    <footer class="app-footer">
+        <div class="container footer-container">
+            <p>&copy; 2026 Neelaveni Dental Clinic. Beside NRI College, Vengal Rao Nagar, Hyderabad. All rights reserved.</p>
+            <div class="footer-links">
+                <span>Justdial rating 4.5/5 ★</span>
+                <span class="separator">|</span>
+                <span>Hours: Mon-Sat 9:30 AM - 7:00 PM</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- App JavaScript -->
+    <script src="app.js"></script>
+</body>
+</html>
